@@ -21,12 +21,11 @@ The script runs from schema creation (`CREATE TABLE`) and data insertion (`INSER
 
 ## Programming Language
 
-- SQL (Microsoft SQL Server / T-SQL)
+- SQL (T-SQL)
 
 ## Development Tools
 
-- Visual Studio Code (with SQL Server `mssql` extension)
-- Microsoft SQL Server 2025 Express Edition
+- Visual Studio Code 
 - GitHub
 
 ## Project Structure
